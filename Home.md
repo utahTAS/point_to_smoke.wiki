@@ -1,0 +1,16 @@
+Welcome to the **point_to_smoke** wiki!
+
+# Purpose
+The Python scripts in this repo are used to: 
+* Convert CSV point source inventory file to ORL input format for SMOKE
+* Create monthly temporal profiles for each facility component (SMOKE format)
+* Assign monthly temporal profiles to reference codes (SMOKE format)
+
+# Future Work
+
+## Input Data
+Sample input data is not provided, currently
+
+## Processing Steps
+There is an order to using the three Python scripts
+
