@@ -8,9 +8,9 @@ The Python scripts in this repo are used to:
 
 # Future Work
 
-## Input Data
+## Provide Input Data
 Sample input data is not provided, currently
 
-## Processing Steps
+## Processing Steps Documentation
 There is an order to using the three Python scripts
 
